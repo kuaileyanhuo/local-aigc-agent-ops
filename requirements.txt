@@ -1,0 +1,2 @@
+# Optional for image thumbnails. 图片缩略图的可选依赖
+Pillow>=10.0
